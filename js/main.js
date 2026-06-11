@@ -487,6 +487,15 @@ const DexDB = (() => {
       healAll() { healParty(); },
       clearSave() { Save.clear(); game.data = Save.fresh(); },
       openDex() { if (state === "overworld") enterDex(); },
+      // 撮影用: 図鑑を全解放（みつけた+つかまえた）
+      completeDex() {
+        for (const d of DexDB.list) {
+          if (!game.data.seen.includes(d.no)) game.data.seen.push(d.no);
+          if (!game.data.caught.includes(d.no)) game.data.caught.push(d.no);
+        }
+        autosave();
+        return game.data.caught.length;
+      },
     },
   };
 

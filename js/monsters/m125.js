@@ -1,0 +1,97 @@
+// No.125 ドラコビ — 崖にすむ子竜。翼はなく岩を登る爪（ドラゴン）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 125,
+  id: "dorakobi",
+  name: "ドラコビ",
+  category: "こりゅうモンスター",
+  desc: "けわしい がけを するどい つめで すいすい のぼる。つばさは まだ ないが あしこしは とても つよい。",
+  stage: 1,
+  types: ["dragon"],
+  stats: { hp: 48, atk: 56, def: 42, spd: 54 },
+  catchRate: 190,
+  evolvesTo: { id: "doragaken", level: 16 },
+  moves: [
+    { name: "ベビーブレス", type: "dragon", power: 45, acc: 100, effect: "none" },
+    { name: "がけのぼり",   type: "normal", power: 35, acc: 100, effect: "none" },
+    { name: "つめとぎ",     type: "normal", power: 0,  acc: 100, effect: "atk_up" },
+    { name: "りゅうのしっぽ", type: "dragon", power: 55, acc: 90, effect: "none" }
+  ],
+  themeColor: "#e8762c",
+  palette: {
+    "o": "#38180c",  // アウトライン（焦げ茶）
+    "r": "#e8762c",  // メインのオレンジ
+    "d": "#b34d14",  // 影
+    "l": "#ffb05e",  // ハイライト
+    "c": "#ffdda6",  // おなか・ツノ・つめ
+    "w": "#ffffff"   // 白目
+  },
+  front: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "..........oo......oo............",
+    ".........occo....occo...........",
+    "........oooooooooooooo..........",
+    ".......orllrrrrrrrrrrro.........",
+    ".......orlrrrrrrrrrrrro.........",
+    ".......orrwwwrrrrwwwrro.........",
+    ".......orrwowrrrrwowrro.........",
+    ".......orrwwwrccrwwwrro.........",
+    ".......odrrrcccccccrrdo.........",
+    "........odrrcoocccrrdo..........",
+    ".........oodrrrrrdoo............",
+    "..........orrrrrro..............",
+    ".........orrcccccrro............",
+    ".........orccccccrrdo....oo.....",
+    "........orcccccccrrrdo...orlo...",
+    "........orcccccccrrrdo..orrdo...",
+    "........orcccccccrrrdoorrddo....",
+    "........orrcccccrrrddo..........",
+    ".........orrrrrrrrddo...........",
+    "........oorrro..orrroo..........",
+    "........orrro....orrdo..........",
+    "........orrro....orrdo..........",
+    ".......occcro...occcdo..........",
+    "........oooo.....oooo...........",
+    "................................"
+  ],
+  back: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "..........oo......oo............",
+    ".........occo....occo...........",
+    "........oooooooooooooo..........",
+    ".......orllrrrrrrrrrrro.........",
+    ".......orlrrrrrrrrrrrdo.........",
+    ".......orrrrrrrrrrrrrdo.........",
+    ".......orrrrrrrrrrrrrdo.........",
+    ".......orrrrrrrrrrrrrdo.........",
+    ".......odrrrrrrrrrrrddo.........",
+    "........odrrrrrrrrrddo..........",
+    ".........oodrrrrrddo............",
+    "..........orrccrro..............",
+    ".........orrrccrrrro............",
+    ".........orrrccrrrrdo....oo.....",
+    "........orrrrccrrrrrdo...orlo...",
+    "........orrrrccrrrrrdo..orrdo...",
+    "........orrrrccrrrrrdoorrddo....",
+    "........orrrrccrrrrddo..........",
+    ".........orrrrrrrrddo...........",
+    "........oorrro..orrroo..........",
+    "........orrro....orrdo..........",
+    "........orrdo....orddo..........",
+    ".......orrrdo...orrddo..........",
+    "........oooo.....oooo...........",
+    "................................"
+  ]
+});

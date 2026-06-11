@@ -103,7 +103,8 @@ if (c.evolvesTo !== null) {
   }
   if (c.stage === 3 || c.stage === 0 || c.stage === 9) err(`stage${c.stage} は evolvesTo: null にしてください`);
 } else {
-  if (c.stage === 1 || c.stage === 2) err(`stage${c.stage} には evolvesTo が必要です`);
+  // stage2 は2段階ファミリーの最終形がありうる（dex_skeleton/validate_all と整合）ので null を許容
+  if (c.stage === 1) err(`stage${c.stage} には evolvesTo が必要です`);
 }
 
 // --- moves ---

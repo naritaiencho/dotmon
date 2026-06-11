@@ -1,0 +1,97 @@
+// No.031 ザブザメ — 波を切る中型ザメ。背ビレが大きい（みず）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 31,
+  id: "zabuzame",
+  name: "ザブザメ",
+  category: "なみきりモンスター",
+  desc: "おおきな せびれで なみを きりさいて すすむ。スピードに のった たいあたりは いわも くだくという。",
+  stage: 2,
+  types: ["water"],
+  stats: { hp: 62, atk: 78, def: 52, spd: 83 },
+  catchRate: 120,
+  evolvesTo: { id: "oozamega", level: 34 },
+  moves: [
+    { name: "なみきりフィン",   type: "water",  power: 60, acc: 95,  effect: "none" },
+    { name: "するどいキバ",     type: "normal", power: 55, acc: 100, effect: "none" },
+    { name: "みをけずる",       type: "normal", power: 0,  acc: 100, effect: "atk_up" },
+    { name: "シャークダッシュ", type: "water",  power: 70, acc: 90,  effect: "none" }
+  ],
+  themeColor: "#3a8ad8",
+  palette: {
+    "o": "#14264a",  // アウトライン（暗紺）
+    "b": "#3a8ad8",  // メインの青（テーマ色）
+    "d": "#2a62a8",  // 影の青
+    "l": "#88c0f0",  // ハイライト
+    "c": "#e8f4ff",  // おなかの白
+    "w": "#ffffff"   // 白目・歯
+  },
+  front: [
+    "................................",
+    "................................",
+    "................oo..............",
+    "...............olbo.............",
+    "..............olbbdo............",
+    "..............olbbbdo...........",
+    ".............olbbbddo...........",
+    ".............obbbbbddo..........",
+    ".........ooobbbbbdddo...........",
+    ".......oolbbbbbbbbbbbddoo.......",
+    "......olbbbbbbbbbbbbbbddo.......",
+    ".....olbbbbbbbbbbbbbbbbddo......",
+    ".....olboobbbbbbbbboobbddo......",
+    ".....olbwwwbbbbbwwwbbbdddo......",
+    ".....olboowbbbbbboowbbdddo......",
+    ".....olboowbbbbbboowbbdddo......",
+    "...oo.olbbbbbbbbbbbbbbbddo.oo...",
+    "..obbbbbbbbbbbbbbbbbbbddddbddo..",
+    "..obdbbbbooooooooooooobddbdddo..",
+    "...oo.obbbowowowowowowobdd.oo...",
+    ".....obbbooooooooooooobdddo.....",
+    ".....obbccccccccccccbbdddo......",
+    ".....obbccccccccccccbbdddo......",
+    "......obcccccccccccbbdddo.......",
+    ".......obccccccccccbbddo........",
+    "........obccccccccbbddo.........",
+    "..........obbbbbbbdddo..........",
+    "........obbbbbdbbbbbbddo........",
+    "......obbbbbooooooobbbbddo......",
+    ".....obbbdo.........obbddo......",
+    ".....oooooo.........oooooo......",
+    "................................"
+  ],
+  back: [
+    "................................",
+    "................................",
+    "................oo..............",
+    "...............obdo.............",
+    "..............olbbdo............",
+    "..............olbbbdo...........",
+    ".............olbbbddo...........",
+    ".............obbbbbddo..........",
+    ".........ooobbbbbdddo...........",
+    ".......oolbbbbbbbbbbbddoo.......",
+    "......olbbbbbbbbbbbbbbddo.......",
+    ".....olbbbbbbbbbbbbbbbbddo......",
+    ".....olbbbbbbbbbbbbbbbbddo......",
+    ".....olbbbbbbdbbbbbbbbdddo......",
+    ".....olbbbbbddbbbbbbbbdddo......",
+    ".....olbbbbbddbbbbbbbbdddo......",
+    "...oo.olbbbbbddbbbbbbbbddo.oo...",
+    "..obbbbbbbbbbddbbbbbbbddddbddo..",
+    "..obdbbbbbbbddddbbbbbbbddbdddo..",
+    "...oo.obbbbbddddbbbbbbbddd.oo...",
+    ".....obbbbbbddddbbbbbbbdddo.....",
+    ".....obbbbbbbddbbbbbbbbdddo.....",
+    ".....obbbbbbbddbbbbbbbbdddo.....",
+    "......obbbbbbddbbbbbbbdddo......",
+    ".......obbbbbddbbbbbbddo........",
+    "........obbbbddbbbbbddo.........",
+    "..........obbbbbbbdddo..........",
+    "........obbbbbdbbbbbbddo........",
+    "......obbbbbooooooobbbbddo......",
+    ".....obbbdo.........obbddo......",
+    ".....oooooo.........oooooo......",
+    "................................"
+  ]
+});
