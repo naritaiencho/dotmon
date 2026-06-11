@@ -1,0 +1,65 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a1020;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: "MS Gothic", "ＭＳ ゴシック", monospace;
+  overflow: hidden;
+}
+
+#frame {
+  position: relative;
+  width: min(96vw, calc(96vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  background: #000;
+  box-shadow: 0 0 60px rgba(80, 140, 220, 0.25), 0 0 14px rgba(0, 0, 0, 0.9);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  touch-action: none;
+}
+
+/* ブラウン管風スキャンライン */
+#scanlines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.14) 3px,
+    rgba(0, 0, 0, 0) 4px
+  );
+  mix-blend-mode: multiply;
+}
+
+#vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 0.36) 100%);
+}
+
+#help {
+  margin-top: 10px;
+  color: #7c88a8;
+  font-size: 12px;
+  display: flex;
+  gap: 22px;
+}
+
+.k1 { color: #8ec8ff; }
+.k2 { color: #ffd966; }
+.k3 { color: #b0a0ff; }

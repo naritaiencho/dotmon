@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ドットモン151 〜きみだけのずかんをかんせいさせよう〜</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="frame">
+  <canvas id="game" width="640" height="360"></canvas>
+  <div id="scanlines"></div>
+  <div id="vignette"></div>
+</div>
+<div id="help">
+  <span class="k1">移動: 矢印/WASD</span>
+  <span class="k2">けってい: Z/Enter</span>
+  <span class="k3">ずかん/キャンセル: X/Esc</span>
+</div>
+
+<!-- データ -->
+<script src="js/data/types.js"></script>
+<script src="js/data/maps.js"></script>
+<script src="js/data/encounters.js"></script>
+<script src="js/monsters.bundle.js"></script>
+
+<!-- エンジン -->
+<script src="js/sprites.js"></script>
+<script src="js/input.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/save.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/overworld.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/dexscene.js"></script>
+<script src="js/main.js"></script>
+<script src="js/touch.js"></script>
+</body>
+</html>
