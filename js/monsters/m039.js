@@ -1,0 +1,97 @@
+// No.039 ハサミガニ — 巨大なハサミの大ガニ。鎧のような甲殻（みず・赤系）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 39,
+  id: "hasamigani",
+  name: "ハサミガニ",
+  category: "よろいガニモンスター",
+  desc: "よろいのような こうらは たいほうでも やぶれない。きょだいな ハサミで いわを くだいて すみかを つくる。",
+  stage: 2,
+  types: ["water"],
+  stats: { hp: 70, atk: 78, def: 92, spd: 38 },
+  catchRate: 100,
+  evolvesTo: null,
+  moves: [
+    { name: "ハサミギロチン", type: "normal", power: 70, acc: 85,  effect: "none" },
+    { name: "しおまきカノン", type: "water",  power: 65, acc: 90,  effect: "none" },
+    { name: "てっぺきシェル", type: "normal", power: 0,  acc: 100, effect: "def_up" },
+    { name: "いわはさみ",     type: "rock",   power: 50, acc: 95,  effect: "none" }
+  ],
+  themeColor: "#d84028",
+  palette: {
+    "o": "#2e0e0a",  // アウトライン（暗赤茶）
+    "r": "#d84028",  // メインの赤（テーマ色）
+    "d": "#a02418",  // 影
+    "l": "#ff8868",  // ハイライト
+    "c": "#f8dcb8",  // はらのクリーム
+    "w": "#ffffff"   // 白目
+  },
+  front: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    ".........oo...oo...oo...........",
+    "..oooo...oro..oro..oro....oooo..",
+    ".olrrdooooooooooooooooooorrddo..",
+    "olrrrdoolrrrrrrrrrrrrrrdoorrrrdo",
+    "oo..rdoolrowworrrowworrdoorr..oo",
+    "olrrrdoolrowoorrrowoorrdoorrrrdo",
+    "oorrrdoolrooorrrrooorrrdoorrrdoo",
+    ".oorrdoolrrrrrrrrrrrrrddoorrdoo.",
+    "..oordoolrroooooooooorrdoordoo..",
+    "...ooooolrrrrrrrrrrrrrddooooo...",
+    ".......orrrrrrrrrrrrrrddo.......",
+    ".......orrrrrrrrrrrrrdddo.......",
+    ".......occccccccccccccddo.......",
+    ".......occccccccccccccddo.......",
+    ".......occccccccccccccddo.......",
+    ".......oooooooooooooooooo.......",
+    ".......or..or......ro..ro.......",
+    ".......or..or......ro..ro.......",
+    ".......or..or......ro..ro.......",
+    "......oor..or......ro..roo......",
+    ".....oor...or......ro...roo.....",
+    ".....ooo...oo......oo...ooo.....",
+    "................................"
+  ],
+  back: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    ".........oo...oo...oo...........",
+    "..oooo...oro..oro..oro....oooo..",
+    ".olrrdooooooooooooooooooorrddo..",
+    "olrrrdoolrrrrrrrrrrrrrrdoorrrrdo",
+    "oo..rdoolrrrrrrrrrrrrrrdoorr..oo",
+    "olrrrdoolrrrddrrrrddrrrdoorrrrdo",
+    "oorrrdoolrrrrrrrrrrrrrddoorrrdoo",
+    ".oorrdoolrddrrrrrrrrrddroorrdoo.",
+    "..oordoolrrrrrrrrrrrrrddoordoo..",
+    "...ooooolrddrrrrrrrrrddrooooo...",
+    ".......orrddrrrrrrrddrrdo.......",
+    ".......orrrrrrrrrrrrrdddo.......",
+    ".......orrrrrrrrrrrrddddo.......",
+    ".......orrrrrrrrrrrrddddo.......",
+    ".......orrrrrrrrrrrrddddo.......",
+    ".......oooooooooooooooooo.......",
+    ".......or..or......ro..ro.......",
+    ".......or..or......ro..ro.......",
+    ".......or..or......ro..ro.......",
+    "......oor..or......ro..roo......",
+    ".....oor...or......ro...roo.....",
+    ".....ooo...oo......oo...ooo.....",
+    "................................"
+  ]
+});

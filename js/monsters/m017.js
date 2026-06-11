@@ -1,0 +1,97 @@
+// No.017 ワタフワリ — 綿毛が雲のように広がった姿。風に乗る（くさ・黄系）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 17,
+  id: "watafuwari",
+  name: "ワタフワリ",
+  category: "かぜのりモンスター",
+  desc: "くもと まちがえられる ほど おおきな わたげ。かぜを あやつり そらを じゆうに とびまわる。",
+  stage: 2,
+  types: ["grass"],
+  stats: { hp: 60, atk: 58, def: 48, spd: 95 },
+  catchRate: 110,
+  evolvesTo: null,
+  moves: [
+    { name: "わたあらし",   type: "grass",  power: 60, acc: 95,  effect: "none" },
+    { name: "かぜのやいば", type: "normal", power: 55, acc: 100, effect: "none" },
+    { name: "かぜまかせ",   type: "normal", power: 0,  acc: 100, effect: "spd_up" },
+    { name: "わたやすめ",   type: "grass",  power: 0,  acc: 100, effect: "heal" }
+  ],
+  themeColor: "#e8d44a",
+  palette: {
+    "o": "#3a3214",  // アウトライン（暗オリーブ）
+    "y": "#e8d44a",  // 顔の黄（テーマ色）
+    "w": "#ffffff",  // わたげの白
+    "f": "#c8d8e0",  // わたげの影
+    "g": "#78b440",  // つるの緑
+    "p": "#f0a0b0"   // ほっぺ
+  },
+  front: [
+    "................................",
+    "................................",
+    "................................",
+    ".....w....................w.....",
+    "........w..............w........",
+    ".............oooooo.............",
+    "......oooo..owwwwwfo..oooo......",
+    ".....owwwwwwwwwwwwwwwfffffo.....",
+    "....owwwwwwwwwwwwwwwwwfffffo....",
+    "...owwwwwwwwwwwwwwwwwwffffffo...",
+    "...owwwwwwwwoyyyyyyowwffffffo...",
+    "...owwwwwwwwoowyyowowwffffffo...",
+    "...owwwwwwwwoowyyowowwffffffo...",
+    "...owwwwwwwwopyooypowwffffffo...",
+    "...owwwwwwwwoyyyyyyowwffffffo...",
+    "...owwwwwwwwoooooooowwffffffo...",
+    "...owwwwwwwwwwwwwwwwwfffffffo...",
+    "....owwwwwwwwwwwwwwwwffffffo....",
+    ".....owwwwwwwwwwwwwwffffffo.....",
+    "......owwwwwwwwwwwwffffffo......",
+    ".......oooooooooooooooooo.......",
+    "...............ogo..............",
+    "..............ogo...............",
+    "...............ogo..............",
+    "...............ogo..............",
+    "...............ogo..............",
+    "............oggggggo............",
+    "...........oggo..oggo...........",
+    "..........ogggo..ogggo..........",
+    "..........ooooo..ooooo..........",
+    "................................",
+    "................................"
+  ],
+  back: [
+    "................................",
+    "................................",
+    "................................",
+    ".....w....................w.....",
+    "........w..............w........",
+    ".............oooooo.............",
+    "......oooo..owwwwwfo..oooo......",
+    ".....owwwwwwwwwwwwwwwfffffo.....",
+    "....owwwwwwwwwwwwwwwwwfffffo....",
+    "...owwwwwwwwwwwwwwwwwwffffffo...",
+    "...owwwwwwwwwwwwwwwwwwffffffo...",
+    "...owwwwwwwwwwwwwwwwwwffffffo...",
+    "...owwwwwwwwwwwwwwwwwwffffffo...",
+    "...owwwwwwwwwwwwwwwwwfffffffo...",
+    "...owwwwwwwwwwwwwwwwwfffffffo...",
+    "...owwwwwwwwwwwwwwwwwfffffffo...",
+    "...owwwwwwwwwwwwwwwwwfffffffo...",
+    "....owwwwwwwwwwwwwwwwffffffo....",
+    ".....owwwwwwwwwwwwwwffffffo.....",
+    "......owwwwwwwwwwwwffffffo......",
+    ".......oooooooooooooooooo.......",
+    "...............ogo..............",
+    "..............ogo...............",
+    "...............ogo..............",
+    "...............ogo..............",
+    "...............ogo..............",
+    "............oggggggo............",
+    "...........oggo..oggo...........",
+    "..........ogggo..ogggo..........",
+    "..........ooooo..ooooo..........",
+    "................................",
+    "................................"
+  ]
+});

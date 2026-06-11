@@ -1,0 +1,97 @@
+// No.146 ナガレボシン — 流星の精。尾を引いて夜空を走る（ほし・ゴースト）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 146,
+  id: "nagareboshin",
+  name: "ナガレボシン",
+  category: "りゅうせいモンスター",
+  desc: "ねがいごとを かなえるために よぞらを はしりまわる。おを ひいた あとには ほしくずが ふりそそぐ。",
+  stage: 2,
+  types: ["ghost"],
+  stats: { hp: 60, atk: 75, def: 50, spd: 95 },
+  catchRate: 95,
+  evolvesTo: null,
+  moves: [
+    { name: "りゅうせいだん", type: "ghost",  power: 70, acc: 90,  effect: "none" },
+    { name: "しっぽコメット", type: "normal", power: 50, acc: 100, effect: "none" },
+    { name: "よぞらかけ",     type: "normal", power: 0,  acc: 100, effect: "spd_up" },
+    { name: "ほしのまたたき", type: "ghost",  power: 60, acc: 95,  effect: "none" }
+  ],
+  themeColor: "#f0c232",
+  palette: {
+    "o": "#38280e",  // アウトライン（暗い金茶）
+    "y": "#f0c232",  // 流星のゴールド（テーマ色）
+    "d": "#c08e20",  // 影
+    "l": "#ffeda0",  // ハイライト・尾
+    "w": "#ffffff",  // 白目・尾のかがやき
+    "p": "#f4a9b0"   // ほっぺ
+  },
+  front: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "...................oo...........",
+    "..................olyo..........",
+    "..................olyo..........",
+    ".................olyyyo.........",
+    ".................oyyyyo.........",
+    "................oyyyyyyo........",
+    "................oyyyyyyo........",
+    "........ooooooooyyyyyyyyooooooo.",
+    ".ooooooolyyyyyyyyyyyyyyyyyyyddo.",
+    "owwllllyolyyyyyowyyyyyowyyyyyddo",
+    ".owwllyoolyyyyyooyyyyyooyyyyyddo",
+    "..ooooo.olyyyyyyyyooyyyyyyyddo..",
+    "..........oyyyyyyyyyyyyyyddo....",
+    "............oyyyyyyyyyyyddo.....",
+    "...........oyyyyyo..oyyyddo.....",
+    "..........oyyyyyo....oyyyddo....",
+    ".........oyyyyo.......oyyddo....",
+    "........oyyyyo.........oyyddo...",
+    ".......oyyyyo...........oyyddo..",
+    ".......oyyyo............oyddo...",
+    "......oyyyo.............oyddo...",
+    "......oyyyo.............oyddo...",
+    ".....oyyyo...............oyddo..",
+    ".....oyyo.................oydo..",
+    ".....ooo..................ooo...",
+    "................................",
+    "................................"
+  ],
+  back: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................oo..............",
+    "...............oydo.............",
+    "...............oydo.............",
+    "..............oyyyyo............",
+    "..............oyyyyo............",
+    ".............oyyyyyyo...........",
+    ".............oyyyyyyo...........",
+    ".....ooooooooyyyyyyyyooooooo....",
+    "....olyyyyyyyyyyyyyyyyyyyddoooo.",
+    ".....olyyyyyyyyllyyyyyyyddowllyo",
+    ".....olyyyyyyyyllyyyyyyyddoooo..",
+    "......olyyyyyyyyyyyyyyyydo......",
+    "........oyyyyyyyyyyyyyyddo......",
+    "..........oyyyyyyyyyyyddo.......",
+    ".........oyyyyyo..oyyyddo.......",
+    "........oyyyyyo....oyyyddo......",
+    ".......oyyyyo.......oyyddo......",
+    "......oyyyyo.........oyyddo.....",
+    ".....oyyyyo...........oyyddo....",
+    ".....oyyyo............oyddo.....",
+    "....oyyyo.............oyddo.....",
+    "....oyyyo.............oyddo.....",
+    "...oyyyo...............oyddo....",
+    "...oyyo.................oydo....",
+    "...ooo..................ooo.....",
+    "................................",
+    "................................"
+  ]
+});

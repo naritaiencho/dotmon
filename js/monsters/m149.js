@@ -1,0 +1,98 @@
+// No.149 ワダツミラ —【伝説】海底神殿に眠る海神の大蛇龍（みず/ドラゴン）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 149,
+  id: "wadatsumira",
+  name: "ワダツミラ",
+  category: "かいしんモンスター",
+  desc: "かいていしんでんに ねむる うみの かみ。めざめると おおなみが おこり うみが さかまくと いう。",
+  stage: 9,
+  types: ["water", "dragon"],
+  stats: { hp: 125, atk: 100, def: 115, spd: 70 },
+  catchRate: 12,
+  evolvesTo: null,
+  moves: [
+    { name: "うずしおブレス",   type: "water",  power: 85, acc: 85,  effect: "none" },
+    { name: "りゅうのうねり",   type: "dragon", power: 70, acc: 95,  effect: "none" },
+    { name: "かいおうのよろい", type: "normal", power: 0,  acc: 100, effect: "def_up" },
+    { name: "つなみおとし",     type: "water",  power: 60, acc: 100, effect: "none" }
+  ],
+  themeColor: "#2e8cc8",
+  palette: {
+    "o": "#0e1c34",  // アウトライン（深海の紺）
+    "b": "#2e8cc8",  // うみの青（テーマ色）
+    "s": "#1d5a92",  // 影の青
+    "c": "#62d8e8",  // ヒレのシアン
+    "t": "#d8f0f8",  // はらの貝がら色",
+    "g": "#ffd23d",  // 王冠とヒゲの金
+    "w": "#ffffff"   // 目のかがやき
+  },
+  front: [
+    "................................",
+    ".........o...o...o..............",
+    "........ogo.ogo.ogo.............",
+    "........ogggggggggo.............",
+    ".......obbbbbbbbbbbo............",
+    "......obbbbbbbbbbbsso...........",
+    "......obwobbbbbbbbsso...........",
+    "...gg.obwobbbbbbbbsso...........",
+    "..gg..obbooobbbbbssso...........",
+    ".gg...obbbbbbbbbbssso...........",
+    "......oooooootbbbbssocco........",
+    "..............ottbbbssocco......",
+    "................ottbbbssocco....",
+    "..................ottbbbsso.....",
+    "...................ottbbbsso....",
+    "....................ottbbbsso...",
+    ".....................ottbbbsso..",
+    ".....................ottbbbsso..",
+    "...oo................ottbbbsso..",
+    "..occo...............ottbbbsso..",
+    "..occco.............oottbbbsso..",
+    "..obbbo.........ooooooooooooo...",
+    "..obbooooooooooooooooooooooo....",
+    "...ottttbbbbbbbbbbbbbbbsssso....",
+    "..otttttbbbbbbbbbbbbbbbbsssso...",
+    "..otttttbbbbbbbbbbbbbbbbsssso...",
+    "..ottttbbbbbbbbbbbbbbbbssssso...",
+    "...otttbbbbbbbbbbbbbbssssso.....",
+    "....ooooooooooooooooooooooo.....",
+    "................................",
+    "................................",
+    "................................"
+  ],
+  back: [
+    "................................",
+    ".........o...o...o..............",
+    "........ogo.ogo.ogo.............",
+    "........ogggggggggo.............",
+    ".......obbbbbbbbbbbo............",
+    "......obbbbbbbbbbbsso...........",
+    "......obbbbbbbbbbbsso...........",
+    "......obbbbbbbbbbbsso...........",
+    "......obbbbbbbbbbsso............",
+    "......obbbbbbbbbbsso............",
+    "......ooooooobbbbssocco.........",
+    "..............obbbbssocco.......",
+    "................obbbbssocco.....",
+    "..................obbbbsso......",
+    "...................obbbbsso.....",
+    "....................obbbbsso....",
+    ".....................obbbbsso...",
+    ".....................obbbbsso...",
+    "...oo................obbbbsso...",
+    "..occo...............obbbbsso...",
+    "..occco.............oobbbbsso...",
+    "..obbbo.........ooooooooooooo...",
+    "..obbooooooooooooooooooooooo....",
+    "...obbbbbbbbbbbbbbbbbbbsssso....",
+    "..obbbbbbbbbbbbbbbbbbbbsssso....",
+    "..obbbbbbbbbbbbbbbbbbbbsssso....",
+    "..obbbbbbbbbbbbbbbbbbbssssso....",
+    "...obbbbbbbbbbbbbbbbssssso......",
+    "....ooooooooooooooooooooooo.....",
+    "................................",
+    "................................",
+    "................................"
+  ]
+});

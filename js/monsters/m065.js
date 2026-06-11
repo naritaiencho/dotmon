@@ -1,0 +1,97 @@
+// No.065 キョセキオー — 古代遺跡の巨石王、体に光る紋様（いわ・stage3）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 65,
+  id: "kyosekioo",
+  name: "キョセキオー",
+  category: "きょせきモンスター",
+  desc: "こだいいせきの おくで ねむっていた いわの おう。からだの もんしょうが ひかると おもい いわも うかぶという。",
+  stage: 3,
+  types: ["rock"],
+  stats: { hp: 88, atk: 75, def: 130, spd: 32 },
+  catchRate: 40,
+  evolvesTo: null,
+  moves: [
+    { name: "キョセキプレス",   type: "rock",   power: 80, acc: 85,  effect: "none" },
+    { name: "ルーンばくは",     type: "rock",   power: 60, acc: 100, effect: "none" },
+    { name: "ひかるもんしょう", type: "normal", power: 0,  acc: 100, effect: "atk_up" },
+    { name: "ずしんずしん",     type: "normal", power: 55, acc: 100, effect: "spd_down" }
+  ],
+  themeColor: "#a09288",
+  palette: {
+    "o": "#2e2326",  // アウトライン（暗灰）
+    "r": "#a09288",  // 巨石メイン（灰）
+    "s": "#6e6058",  // 影の灰
+    "l": "#c8bcb2",  // ハイライト
+    "y": "#ffa64d",  // 光る紋様（アンバー）
+    "w": "#ffffff"   // 白目
+  },
+  front: [
+    ".........oo....oo....oo.........",
+    "........olro..olro..orso........",
+    "........olrroolrroorrsso........",
+    "........oooooooooooooooo........",
+    ".......ollrrrrrrrrrrrrsso.......",
+    ".......olrooorrrrrrooorso.......",
+    ".......olrwwwrrrrrrwwwrso.......",
+    ".......olrowwrrrrrrowwrso.......",
+    ".......olrrrrrrrrrrrrrsso.......",
+    ".......olrrsrrrrrrrrsrrso.......",
+    ".......olrroooooooooorrso.......",
+    ".......olsrrrrrrrrrrsssso.......",
+    ".......oooooooooooooooooo.......",
+    ".oooooo.ollrrrrrrrrrrsso.oooooo.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olyrso.olryrrryyrrryrso.orysso.",
+    ".olrrso.olryrryyyyrryrso.olrsso.",
+    ".olrrso.olryrryyyyrryrso.olrsso.",
+    ".olrrso.olryrrryyrrryrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".osrsso.olsyrrrrrrrrysso.osrsso.",
+    ".oooooo.olssrrrrrrrrssso.oooooo.",
+    "........osssssssssssssso........",
+    "........oooooooooooooooo........",
+    "........olrrrso..orrrsso........",
+    "........olrrrso..orrrsso........",
+    "........olrrrso..orrrsso........",
+    "........ooooooo..ooooooo........",
+    "................................",
+    "................................"
+  ],
+  back: [
+    ".........oo....oo....oo.........",
+    "........olro..olro..orso........",
+    "........olrroolrroorrsso........",
+    "........oooooooooooooooo........",
+    ".......ollrrrrrrrrrrrrsso.......",
+    ".......olrrsrrrrrrrrsrrso.......",
+    ".......olrrrsrrrrrrsrrsso.......",
+    ".......olrsrrrrrrrrrrrsso.......",
+    ".......olrrrrrrrrrrrrrsso.......",
+    ".......olrrsrrrrrrrrsrrso.......",
+    ".......olrrrrrsrrrrrrrsso.......",
+    ".......olsrrrrrrrrrrsssso.......",
+    ".......oooooooooooooooooo.......",
+    ".oooooo.ollrrrrrrrrrrsso.oooooo.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olyrso.olryrrrrrrrryrso.orysso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olrrso.olryyyyyyyyyyrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".olrrso.olryrrrrrrrryrso.olrsso.",
+    ".osrsso.olsyrrrrrrrrysso.osrsso.",
+    ".oooooo.olssrrrrrrrrssso.oooooo.",
+    "........osssssssssssssso........",
+    "........oooooooooooooooo........",
+    "........olrrrso..orrrsso........",
+    "........olrrrso..orrrsso........",
+    "........olrrrso..orrrsso........",
+    "........ooooooo..ooooooo........",
+    "................................",
+    "................................"
+  ]
+});

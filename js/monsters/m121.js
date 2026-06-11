@@ -1,0 +1,97 @@
+// No.121 ウンリュウガ — 雲の上の大龍。長いヒゲ、雲の輪をくぐる（ドラゴン/みず・stage3）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 121,
+  id: "unryuuga",
+  name: "ウンリュウガ",
+  category: "うんかいモンスター",
+  desc: "うんかいを ゆうゆうと およぐ おおりゅう。ながい ヒゲで くもを あつめ くもの わを くぐって あめを ふらせる。",
+  stage: 3,
+  types: ["dragon", "water"],
+  stats: { hp: 96, atk: 84, def: 75, spd: 90 },
+  catchRate: 45,
+  evolvesTo: null,
+  moves: [
+    { name: "うんかいは",   type: "dragon", power: 85, acc: 85,  effect: "none" },
+    { name: "おおあめおこし", type: "water",  power: 70, acc: 90,  effect: "none" },
+    { name: "くもにのる",   type: "normal", power: 0,  acc: 100, effect: "spd_up" },
+    { name: "ヒゲのムチ",   type: "normal", power: 45, acc: 100, effect: "paralyze" }
+  ],
+  themeColor: "#26a89b",
+  palette: {
+    "o": "#0f3230",  // アウトライン（暗青緑）
+    "t": "#26a89b",  // メインの青緑
+    "d": "#177c72",  // 影
+    "l": "#8ce8d8",  // ハイライト・なみがしら
+    "c": "#f3efd2",  // はら・ヒゲ・つの
+    "w": "#ffffff"   // 白目・くも
+  },
+  front: [
+    "........oo..o...oo..o...........",
+    "........occoco..occoco..........",
+    ".........occco...occco..........",
+    "........oocccooooocccoo.........",
+    "........otlttttttttttttdo.......",
+    ".......otltttttttttttttttdo.....",
+    ".......ottooottttttooottdo......",
+    ".......ottwwwttttttwwwttdo......",
+    ".......ottwowttttttwowttdo......",
+    ".......otttoottttttttttdo.......",
+    ".oo.....ottttttttttttttdo....oo.",
+    "occo.....oottttttttttoo....occo.",
+    ".occo....ottcccccccccttdo...occo",
+    "..oco....ottcccccccccttdo....oco",
+    ".........ottcccccccccttddo......",
+    "..........ottcccccccccttddo.....",
+    "...........ottccccccccttddo.....",
+    "............otttcccccctttddo....",
+    ".............otttccccttttddo....",
+    "...owwoo......ottttccttttddo....",
+    "..owwwwoo......otttcctttddo.....",
+    ".owwwwwwoo....otltcctttddoowww..",
+    "..owwwwoo......otttcctttddowwww.",
+    "............oootttccttttddoowww.",
+    "....oo....oottttttcctttddo......",
+    "...otlo..ootttttttcctttddo......",
+    "...otllooottttttttcctttddo......",
+    "..otlldttcttcttttcctttttddo.....",
+    "owwoottddtttctttctttttttddoowwo.",
+    "owwwwoddtttttttttttttddoowwwwo..",
+    ".owwo.ooooooooooooooooo..owwo...",
+    "................................"
+  ],
+  back: [
+    "........oo..o...oo..o...........",
+    "........occoco..occoco..........",
+    ".........occco...occco..........",
+    "........oocccooooocccoo.........",
+    "........otlttttttttttttdo.......",
+    ".......otltttttttttttttttdo.....",
+    ".......otlttttttttttttttddo.....",
+    ".......ottttttttttttttttddo.....",
+    ".......ottttttttttttttttddo.....",
+    ".......otttttttttttttttdo.......",
+    ".oo.....ottttttttttttttdo....oo.",
+    "occo.....oottttttttttoo....occo.",
+    ".occo....ottttdddddttttdo...occo",
+    "..oco....ottttdddddttttdo....oco",
+    "......ottttdddddttttddo.........",
+    ".....ottttdddddttttddo..........",
+    "....otttdddddttttddo............",
+    "...otttdddddtttddo..............",
+    "...ottdddddtttddo...............",
+    "...ottdddttttddo........owwoo...",
+    "...ottdddttttddo.......owwwwoo..",
+    "...ottdddttttddo......owwwwwwoo.",
+    "...ottdddttttddo.......owwwwoo..",
+    "....oottdddttttttddo............",
+    "......oottddtttttttddo....oo....",
+    "........oottddttttttttdo..olto..",
+    ".........oottddttttttttdoollto..",
+    ".....ottttcttctttttttttdddlltdo.",
+    "owwooddtttctttcttttttttdddoowwo.",
+    "owwwwoodddtttttttttttdddoowwwwo.",
+    ".owwo..ooooooooooooooooo..owwo..",
+    "................................"
+  ]
+});

@@ -1,0 +1,97 @@
+// No.023 マグヤモ — 溶岩色のヤモリ。かべにぺたぺた張り付く（ほのお・stage1）
+window.DEX = window.DEX || [];
+window.DEX.push({
+  no: 23,
+  id: "maguyamo",
+  name: "マグヤモ",
+  category: "ヤモリモンスター",
+  desc: "ようがんの ちかくの いわかべに すみつき ぺたぺたと のぼる。しっぽの さきは さわると あつい。",
+  stage: 1,
+  types: ["fire"],
+  stats: { hp: 46, atk: 50, def: 54, spd: 44 },
+  catchRate: 210,
+  evolvesTo: { id: "yougamori", level: 17 },
+  moves: [
+    { name: "ひのこタッチ",   type: "fire",   power: 40, acc: 100, effect: "none" },
+    { name: "ぺたぺたビンタ", type: "normal", power: 35, acc: 100, effect: "none" },
+    { name: "かべのぼり",     type: "normal", power: 0,  acc: 100, effect: "def_up" },
+    { name: "マグマしっぽ",   type: "fire",   power: 55, acc: 95,  effect: "burn" }
+  ],
+  themeColor: "#e8732a",
+  palette: {
+    "o": "#3a1505",  // アウトライン（暗赤茶）
+    "r": "#e8732a",  // メインの溶岩オレンジ（テーマ色）
+    "s": "#a8481a",  // 影のオレンジ
+    "c": "#ffdf9e",  // おなかのクリーム
+    "y": "#ffc83c",  // 指のパッド・しっぽの発光
+    "w": "#ffffff"   // 白目
+  },
+  front: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "..........oo......oo............",
+    ".........orro....orro...........",
+    "........oorrooooooorroo.........",
+    ".......orrrrrrrrrrrrrrro........",
+    ".......orwwwrrrrrrrwwwro........",
+    ".......orowwrrrrrrrowwro........",
+    ".......orwwwrrrrrrrwwwro........",
+    ".......orrrrrorrrorrrrso........",
+    ".......osrooooooooooorso........",
+    "........oorrrrrrrrrrroo.........",
+    ".........oorrrrrrrroo...........",
+    "....oooooorccccccccro..ooooo....",
+    "...oyyyrrorccccccccrorryyyo.....",
+    "...ooooooorccccccccrooooooo.....",
+    ".........orccccccccro..oo.......",
+    ".........orccccccccro.oyyo......",
+    ".........orccccccccro.orro......",
+    ".........orccccccccrooro........",
+    ".........osccccccccso...........",
+    "........ooyyooooooyyoo..........",
+    "................................",
+    "................................"
+  ],
+  back: [
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "................................",
+    "..........oo......oo............",
+    ".........orro....orro...........",
+    "........oorrooooooorroo.........",
+    ".......orrrrrrrrrrrrrrro........",
+    ".......orrrrrrrrrrrrrsso........",
+    ".......orryrrrrrrrryrsso........",
+    ".......orrrrrrrrrrrrrsso........",
+    ".......orrrryrrrryrrrsso........",
+    ".......osrrrrrrrrrrrrsso........",
+    "........oorrrrrrrrrrsoo.........",
+    ".........oorrrrrrrsoo...........",
+    "....oooooorrrrrrrrrro..ooooo....",
+    "...oyyyrrorryrrrryrrorryyyo.....",
+    "...ooooooorrrrrrrrrrooooooo.....",
+    ".........orrrrrrrrsro..oo.......",
+    ".........orryrrrrysro.oyyo......",
+    ".........orrrrrrrrsro.orro......",
+    ".........orrrrrrrrsrooro........",
+    ".........osrrrrrrrsso...........",
+    "........ooyyooooooyyoo..........",
+    "................................",
+    "................................"
+  ]
+});
